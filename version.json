@@ -1,10 +1,10 @@
 {
-  "code": 3,
-  "name": "0.2.0",
+  "code": 4,
+  "name": "0.2.1",
   "notes": [
-    "アプリ内から更新できるようになりました"
+    "テーマアイコン（ホーム画面の色に合わせるアイコン）に対応しました"
   ],
   "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
-  "sha256": "b39e80a5f160af4c89ac5b2f405c7169c4019421f54bb63f56d327959f2b3798",
-  "size": 18016203
+  "sha256": "140f59dd1340c2a12883495699184f8992fa69fc1de79bfb6c99b4f78b60c387",
+  "size": 18016743
 }
