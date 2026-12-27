@@ -1,0 +1,10 @@
+{
+  "code": 3,
+  "name": "0.2.0",
+  "notes": [
+    "アプリ内から更新できるようになりました"
+  ],
+  "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
+  "sha256": "b39e80a5f160af4c89ac5b2f405c7169c4019421f54bb63f56d327959f2b3798",
+  "size": 18016203
+}
