@@ -1,12 +1,10 @@
 {
-  "code": 6,
-  "name": "0.3.0",
+  "code": 7,
+  "name": "0.4.0",
   "notes": [
-    "読んだページを、目盛りを左右に流して選べるようにしました",
-    "Bookmoryの記録を取り込めるようにしました",
-    "表紙のない本を、書名でも探し直すようにしました（取り込みのとき）"
+    "ホーム画面のウィジェットを追加しました（マイページから置けます）"
   ],
   "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
-  "sha256": "81082f0a4a83b138045a1a6ad100f434cf6991cdc56dbc0e28f9592c6f44a311",
-  "size": 18047463
+  "sha256": "02ae758473e0cbf8b13cbb643fbe3554ac5ae8aeb4564493bc4675a76ed7db12",
+  "size": 18055687
 }
