@@ -1,11 +1,11 @@
 {
-  "code": 10,
-  "name": "0.5.0",
+  "code": 11,
+  "name": "0.6.0",
   "notes": [
-    "「今の1冊」を選んで、ホームとウィジェットの先頭に固定できるようにしました",
-    "今の1冊に、あと約何回で読み終わるかを出すようにしました"
+    "Kindleを開いたら、計測を始めるか通知で聞けるようにしました（マイページの設定でオンにします）",
+    "Pixel Watchに計測の通知が届いたとき、一時停止と再開ができるようにしました"
   ],
   "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
-  "sha256": "9eb1ca6f861bd459ec9e50b466b9a96111d7a8d99cb5b2d3cb9c488b11a4af98",
-  "size": 18079743
+  "sha256": "1dd2a8a0cff93fb2d48fed638fb281ec9c6aafc8ad55e76ee4b314c39e4745ce",
+  "size": 18088199
 }
