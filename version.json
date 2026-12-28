@@ -1,10 +1,10 @@
 {
-  "code": 7,
-  "name": "0.4.0",
+  "code": 8,
+  "name": "0.4.1",
   "notes": [
-    "ホーム画面のウィジェットを追加しました（マイページから置けます）"
+    "ウィジェットを縦に広げると、ほかの読書中の本も並ぶようにしました"
   ],
   "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
-  "sha256": "02ae758473e0cbf8b13cbb643fbe3554ac5ae8aeb4564493bc4675a76ed7db12",
-  "size": 18055687
+  "sha256": "0e459dd6b6b13acc73a3353a21633a94523c8cc0fd4c17908909302ee3cb98d3",
+  "size": 18057319
 }
