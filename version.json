@@ -1,11 +1,10 @@
 {
-  "code": 11,
-  "name": "0.6.0",
+  "code": 12,
+  "name": "0.6.1",
   "notes": [
-    "Kindleを開いたら、計測を始めるか通知で聞けるようにしました（マイページの設定でオンにします）",
-    "Pixel Watchに計測の通知が届いたとき、一時停止と再開ができるようにしました"
+    "計測中の通知を、ウォッチにも送るようにしました（マイページの設定でオフにできます）"
   ],
   "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
-  "sha256": "1dd2a8a0cff93fb2d48fed638fb281ec9c6aafc8ad55e76ee4b314c39e4745ce",
-  "size": 18088199
+  "sha256": "253d7a20d6ae0ef559464e27924cc0f52387aaa242b8f627a3882c1658a72339",
+  "size": 18089775
 }
