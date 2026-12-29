@@ -1,10 +1,12 @@
 {
-  "code": 12,
-  "name": "0.6.1",
+  "code": 13,
+  "name": "0.7.0",
   "notes": [
-    "計測中の通知を、ウォッチにも送るようにしました（マイページの設定でオフにできます）"
+    "ウォッチの通知から計測を始められるようにしました",
+    "ホーム画面の「Kindleで読む」から、計測とKindleを同時に始められるようにしました",
+    "ユーザー補助（フルコントロール）を使う機能を取り除きました"
   ],
   "url": "https://raw.githubusercontent.com/daisuke-okada/dokusho-app/main/dokusho.apk",
-  "sha256": "253d7a20d6ae0ef559464e27924cc0f52387aaa242b8f627a3882c1658a72339",
-  "size": 18089775
+  "sha256": "60753884c077429fed7c86effced5f7381de5f38a0748478473df5bba7d07fa9",
+  "size": 18086603
 }
